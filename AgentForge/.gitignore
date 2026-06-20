@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+pip-wheel-metadata/
+.eggs/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.pydevproject
+.settings/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.pytest_cache/
+.tox/
+nosetests.xml
+
+# Linting/Cache
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# AgentForge specific
+*.db
+*.sqlite3
+agentforge_data/
+logs/
+.traces/
+.cost_cache/
+sandbox/
+runtime/
+
+# Docker
+.docker/
+
+# Environment configuration
+.env
+.env.local
+.env.production
+config.local.yaml
+
+# Alembic migrations (except versions directory)
+alembic/versions/*.pyc
